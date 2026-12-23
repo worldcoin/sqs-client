@@ -10,5 +10,5 @@
   - "code-lang:go"
 "spec":
   "lifecycle": "production"
-  "owner": "proof-of-personhood"
+  "owner": "world-id-issuers"
   "type": "service"
